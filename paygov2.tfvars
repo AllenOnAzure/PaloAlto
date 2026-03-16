@@ -16,7 +16,7 @@ admin_username = "panadmin"
 admin_password = "Dimension100" # ⚠️ CHANGE THIS to a strong password before deployment
 
 # SSH key path - using forward slashes (works on Windows)
-ssh_public_key_path = "C:/allens-ssh-key/crs-host-linux.pem"
+ssh_public_key_path = "C:/allens-ssh-key/host-linux.pem"
 
 # --- Firewall Performance & Version ---
 vm_size       = "Standard_D3_v2"
