@@ -1,0 +1,20 @@
+# Bootstrap initialization file for VM-Series
+# Configured for Fast HA Failover with ExpressRoute
+
+hostname=PA-VM-${vmseries_name}
+panorama-server=
+tplname=
+dgname=
+
+# Management interface is DHCP (Azure assigns)
+ip-address=
+default-gateway=
+dns-primary=168.63.129.16
+dns-secondary=
+
+# Allow HTTPS for load balancer health checks
+http-enable=yes
+https-enable=yes
+
+# No Azure service principal - Fast HA doesn't use API calls
+azure-service-principal=
