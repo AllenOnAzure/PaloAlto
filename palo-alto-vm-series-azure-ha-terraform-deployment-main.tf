@@ -215,7 +215,7 @@ module "vmseries" {
   authentication = {
     username = var.admin_username
     password = var.admin_password
-    ssh_keys = ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDzlW87j9t7IgD7CnoHOf+TG5wRBTlWGeuCBkfR//R5bMW8U3h5Gwp19Q6A0/H1QKoZgR5lXmSP+dclzpsbOPonU7gHPGdm8G/eKK/N77bnJM5Oduc5/VaoXRK7jR0TMV9a1+wt3QVrqBFNJW8sy3hitf+gMyxIwtXsSdRuIVPUEhkr0kRwtlu8ECasqfc3qfqqJfrHeoXcq/qvJTOnoB36l5rkQ+b8JcIHp0+zPiSYQ6dLqL+zwJ2yOzSNxG574eqQBeVGkldxDENA7vvpsq7lFaUIf0Z28KFCDwP3U2A1zjP5MPuxkgDXWxgiBDKiNMCmUgcpqiUe90s4jYwpQYt0fG/QjRnVHLCqD0uw6IDOuujogeoLs82RyNxU9DNaCdlaoXWIcdtf8U6Pv2Awb6zPe7r3KgJ/KDsayxZs7gPgD3Iax1tVeV5gIj1+RYgTM/C3ekllSfrIIZAqOzR6B4+jA+v69ebuKGo4ssNgYwxsqHPPM0PoqPAu9daqcqoQ6tE="]
+    ssh_keys = ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDzlW---qlaoXWIcdtfsqHPPM0PoqPAu9daqcqoQ6tE="]
   }
 
   # Image configuration
